@@ -1,318 +1,1583 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home | Namposh IT Solution Company</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<link
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-  rel="stylesheet"
-/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Namposh IT Solution | Custom Software, AI Agents, ERP, Web &amp; App Development Company in India</title>
+  <meta name="description" content="Namposh IT Solution is a leading IT & AI engineering company in India building custom software, enterprise ERPs, autonomous AI agents, iOS/Android mobile apps, high-converting websites, and cloud cybersecurity solutions." />
+  <meta name="keywords" content="Namposh IT Solution, Custom Software Development India, AI Agents Development, Enterprise ERP Software, Web Development Company Gwalior, Mobile App Development, Cybersecurity Services, IT Consulting India" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://namposhitsolution.com/" />
 
-<link
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-  rel="stylesheet"
-/>
-<style>
-    #bg-wrap {
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        z-index: -1;
-        /* Ensure it's behind other content */
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Namposh IT Solution" />
+  <meta property="og:title" content="Namposh IT Solution | From One Idea To Scalable AI &amp; Digital Products" />
+  <meta property="og:description" content="Enterprise software, custom ERPs, AI agents, mobile apps, and cloud cybersecurity engineered for scale. Trusted by 150+ global clients." />
+  <meta property="og:url" content="https://namposhitsolution.com/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Namposh IT Solution | Custom Software, AI &amp; ERP Engineering" />
+  <meta name="twitter:description" content="From one idea to scalable AI &amp; digital products. Explore our 150+ client portfolio and book a free AI consultation." />
+
+  <!-- JSON-LD Structured Data: Organization & ITService Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["Organization", "ITService"],
+    "name": "Namposh IT Solution",
+    "url": "https://namposhitsolution.com/",
+    "telephone": "+91-7089375481",
+    "email": "namposhitsolution@gmail.com",
+    "description": "Namposh IT Solution delivers custom software development, enterprise ERP systems, AI automation agents, web and mobile app engineering, and zero-trust cloud cybersecurity.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Char Shahar Ka Naka, Sharma Farm Road",
+      "addressLocality": "Gwalior",
+      "addressRegion": "Madhya Pradesh",
+      "postalCode": "474001",
+      "addressCountry": "IN"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+91-7089375481",
+      "contactType": "sales",
+      "areaServed": "Worldwide",
+      "availableLanguage": ["English", "Hindi"]
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "IT & AI Engineering Services",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Solutions & Autonomous Agents" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Software & Cloud ERP Systems" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web & SaaS Platform Development" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "iOS & Android Mobile App Development" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cybersecurity & Cloud DevOps" } }
+      ]
+    }
+  }
+  </script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Fredoka (for matching rounded glossy wordmark styling) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            logo: ['Fredoka', 'Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brandCyan: '#00D4C8',
+            brandBlue: '#2563EB',
+            brandViolet: '#7C3AED',
+            iceSurface: '#F8FAFF',
+          },
+          boxShadow: {
+            'card-soft': '0 20px 45px -12px rgba(37, 99, 235, 0.10), 0 4px 16px -4px rgba(15, 23, 42, 0.05)',
+            'card-float': '0 25px 55px -14px rgba(37, 99, 235, 0.18), 0 8px 20px -6px rgba(124, 58, 237, 0.09)',
+            'brand-glow': '0 14px 32px -6px rgba(37, 99, 235, 0.42), 0 6px 16px -4px rgba(0, 212, 200, 0.28)',
+          },
+          animation: {
+            'float-a': 'floatA 6s ease-in-out infinite',
+            'float-b': 'floatB 7s ease-in-out 1s infinite',
+            'float-c': 'floatA 6.5s ease-in-out 2s infinite',
+            'pulse-bar': 'pulseBar 3.2s ease-in-out infinite',
+          },
+          keyframes: {
+            floatA: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-10px)' },
+            },
+            floatB: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-12px)' },
+            },
+            pulseBar: {
+              '0%, 100%': { transform: 'scaleY(1)' },
+              '50%': { transform: 'scaleY(0.84)' },
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FFFFFF;
+      color: #0F172A;
+      overflow-x: hidden;
     }
 
-    /* Main container for the statistics section */
-.dis {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    flex-wrap: wrap;
-    margin: 50px 0;
-    padding: 20px;
-   
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-}
+    /* Official Namposh Brand Gradient (Cyan -> Royal Blue -> Electric Violet) */
+    .brand-gradient {
+      background: linear-gradient(135deg, #00D4C8 0%, #2563EB 52%, #7C3AED 100%);
+    }
 
-/* Styling each individual statistic box */
-.subdis {
-    flex: 1 1 20%;
-    max-width: 200px;
-    text-align: center;
-    margin: 20px;
-    padding: 20px;
-    background-color: #fff;
-    border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    transition: transform 0.3s, box-shadow 0.3s;
-}
+    .brand-gradient-text {
+      background: linear-gradient(135deg, #00B8B0 0%, #2563EB 52%, #7C3AED 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
 
-/* Adding hover effect */
-.subdis:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-}
+    /* Soft Ambient Hero Radial Backdrop */
+    .hero-ambient {
+      background:
+        radial-gradient(circle at 74% 48%, rgba(37, 99, 235, 0.11) 0%, rgba(0, 212, 200, 0.08) 32%, rgba(124, 58, 237, 0.07) 52%, rgba(255, 255, 255, 0) 74%),
+        linear-gradient(180deg, #F7FBFF 0%, #FFFFFF 100%);
+    }
 
-/* Styling the number heading */
-.subdis h1 {
-    font-size: 3rem;
-    font-weight: bold;
-    color: #0078ff;
-    margin: 10px 0;
-}
+    /* Crisp Floating Widget Cards */
+    .floating-widget {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(226, 232, 240, 0.95);
+      box-shadow: 0 22px 48px -12px rgba(37, 99, 235, 0.14), 0 6px 18px -4px rgba(15, 23, 42, 0.06);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+    }
 
-/* Styling the description */
-.subdis p {
-    font-size: 1rem;
-    color: #555;
-    margin: 5px 0;
-    font-weight: 500;
-}
+    .floating-widget:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 28px 56px -12px rgba(37, 99, 235, 0.22), 0 10px 24px -6px rgba(124, 58, 237, 0.12);
+    }
 
-</style>
+    /* Primary Gradient Pill CTA */
+    .btn-brand-pill {
+      background: linear-gradient(135deg, #00D4C8 0%, #2563EB 52%, #7C3AED 100%);
+      background-size: 160% 160%;
+      box-shadow: 0 12px 28px -6px rgba(37, 99, 235, 0.42);
+      transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
 
-<body>
-    <div id="bg-wrap">
-        <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+    .btn-brand-pill:hover {
+      background-position: right center;
+      transform: translateY(-2px);
+      box-shadow: 0 18px 36px -6px rgba(124, 58, 237, 0.48);
+    }
+
+    /* Active Navigation Underline */
+    .nav-link {
+      position: relative;
+      padding-bottom: 6px;
+      transition: color 0.2s ease;
+    }
+
+    .nav-link.active {
+      color: #2563EB;
+      font-weight: 700;
+    }
+
+    .nav-link.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 3px;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, #00D4C8, #2563EB, #7C3AED);
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F8FAFF;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #00D4C8, #2563EB, #7C3AED);
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-500/15 selection:text-blue-700">
+
+  <!-- TOP PORTAL REDIRECT BAR -->
+  <div class="bg-gradient-to-r from-cyan-50 via-blue-50 to-violet-50 border-b border-blue-100 py-2 px-4 text-center text-xs sm:text-sm text-slate-700">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2">
+      <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white border border-blue-200 text-blue-700 font-bold text-[11px] shadow-xs">
+        <span class="w-1.5 h-1.5 rounded-full bg-cyan-500 animate-ping"></span>
+        OFFICIAL PORTAL
+      </span>
+      <span>Explore complete enterprise solutions, pricing &amp; live client support at</span>
+      <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="font-extrabold brand-gradient-text hover:opacity-85 underline decoration-blue-400 underline-offset-4 inline-flex items-center gap-1">
+        namposhitsolution.com <span>↗</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- CLEAN WHITE STICKY HEADER WITH OFFICIAL 3D GRADIENT NAMPOSH LOGO -->
+  <header class="sticky top-0 z-40 bg-white/92 backdrop-blur-xl border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 sm:h-22">
+        <!-- Official Recreated 3D Glossy Gradient Logo -->
+        <a href="#home" class="flex items-center group focus:outline-none" aria-label="Namposh IT Solution Home">
+          <svg role="img" aria-label="Namposh IT Solution Official 3D Gradient Logo" class="h-12 sm:h-14 w-auto transition-transform duration-300 group-hover:scale-[1.03]" viewBox="0 0 320 124" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <title>Namposh IT Solution Official Logo</title>
             <defs>
-                <radialGradient id="Gradient1" cx="50%" cy="50%" fx="0.441602%" fy="50%" r=".5">
-                    <animate attributeName="fx" dur="34s" values="0%;3%;0%" repeatCount="indefinite"></animate>
-                    <stop offset="0%" stop-color="rgba(255, 0, 255, 1)"></stop>
-                    <stop offset="100%" stop-color="rgba(255, 0, 255, 0)"></stop>
-                </radialGradient>
-                <radialGradient id="Gradient2" cx="50%" cy="50%" fx="2.68147%" fy="50%" r=".5">
-                    <animate attributeName="fx" dur="23.5s" values="0%;3%;0%" repeatCount="indefinite"></animate>
-                    <stop offset="0%" stop-color="rgba(255, 255, 0, 1)"></stop>
-                    <stop offset="100%" stop-color="rgba(255, 255, 0, 0)"></stop>
-                </radialGradient>
-                <radialGradient id="Gradient3" cx="50%" cy="50%" fx="0.836536%" fy="50%" r=".5">
-                    <animate attributeName="fx" dur="21.5s" values="0%;3%;0%" repeatCount="indefinite"></animate>
-                    <stop offset="0%" stop-color="rgba(0, 255, 255, 1)"></stop>
-                    <stop offset="100%" stop-color="rgba(0, 255, 255, 0)"></stop>
-                </radialGradient>
-                <radialGradient id="Gradient4" cx="50%" cy="50%" fx="4.56417%" fy="50%" r=".5">
-                    <animate attributeName="fx" dur="23s" values="0%;5%;0%" repeatCount="indefinite"></animate>
-                    <stop offset="0%" stop-color="rgba(0, 255, 0, 1)"></stop>
-                    <stop offset="100%" stop-color="rgba(0, 255, 0, 0)"></stop>
-                </radialGradient>
-                <radialGradient id="Gradient5" cx="50%" cy="50%" fx="2.65405%" fy="50%" r=".5">
-                    <animate attributeName="fx" dur="24.5s" values="0%;5%;0%" repeatCount="indefinite"></animate>
-                    <stop offset="0%" stop-color="rgba(0,0,255, 1)"></stop>
-                    <stop offset="100%" stop-color="rgba(0,0,255, 0)"></stop>
-                </radialGradient>
-                <radialGradient id="Gradient6" cx="50%" cy="50%" fx="0.981338%" fy="50%" r=".5">
-                    <animate attributeName="fx" dur="25.5s" values="0%;5%;0%" repeatCount="indefinite"></animate>
-                    <stop offset="0%" stop-color="rgba(255,0,0, 1)"></stop>
-                    <stop offset="100%" stop-color="rgba(255,0,0, 0)"></stop>
-                </radialGradient>
+              <!-- Main Logo Cyan -> Royal Blue -> Electric Violet Gradient -->
+              <linearGradient id="namposhMainGrad" x1="18" y1="20" x2="302" y2="96" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#00E5D1" />
+                <stop offset="32%" stop-color="#1D70F2" />
+                <stop offset="68%" stop-color="#4F46E5" />
+                <stop offset="100%" stop-color="#8B1FE8" />
+              </linearGradient>
+              <!-- Bracket Gradient -->
+              <linearGradient id="bracketGrad" x1="105" y1="8" x2="215" y2="42" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#00E5D1" />
+                <stop offset="50%" stop-color="#2563EB" />
+                <stop offset="100%" stop-color="#8B1FE8" />
+              </linearGradient>
+              <!-- Glossy Top Highlight -->
+              <linearGradient id="glossHighlight" x1="0" y1="45" x2="0" y2="75" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55" />
+                <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0" />
+              </linearGradient>
+              <!-- Subtle 3D Drop Shadow -->
+              <filter id="logo3dShadow" x="-10%" y="-10%" width="120%" height="130%">
+                <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#1E3A8A" flood-opacity="0.22" />
+              </filter>
             </defs>
-            <!--<rect x="0" y="0" width="100%" height="100%" fill="url(#Gradient4)">
-        <animate attributeName="x" dur="20s" values="25%;0%;25%" repeatCount="indefinite" />
-        <animate attributeName="y" dur="21s" values="0%;25%;0%" repeatCount="indefinite" />
-        <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="17s" repeatCount="indefinite"/>
-        </rect>
-        <rect x="0" y="0" width="100%" height="100%" fill="url(#Gradient5)">
-        <animate attributeName="x" dur="23s" values="0%;-25%;0%" repeatCount="indefinite" />
-        <animate attributeName="y" dur="24s" values="25%;-25%;25%" repeatCount="indefinite" />
-        <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="18s" repeatCount="indefinite"/>
-        </rect>
-        <rect x="0" y="0" width="100%" height="100%" fill="url(#Gradient6)">
-        <animate attributeName="x" dur="25s" values="-25%;0%;-25%" repeatCount="indefinite" />
-        <animate attributeName="y" dur="26s" values="0%;-25%;0%" repeatCount="indefinite" />
-        <animateTransform attributeName="transform" type="rotate" from="360 50 50" to="0 50 50" dur="19s" repeatCount="indefinite"/>
-        </rect>-->
-            <rect x="13.744%" y="1.18473%" width="100%" height="100%" fill="url(#Gradient1)"
-                transform="rotate(334.41 50 50)">
-                <animate attributeName="x" dur="20s" values="25%;0%;25%" repeatCount="indefinite"></animate>
-                <animate attributeName="y" dur="21s" values="0%;25%;0%" repeatCount="indefinite"></animate>
-                <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="7s"
-                    repeatCount="indefinite"></animateTransform>
-            </rect>
-            <rect x="-2.17916%" y="35.4267%" width="100%" height="100%" fill="url(#Gradient2)"
-                transform="rotate(255.072 50 50)">
-                <animate attributeName="x" dur="23s" values="-25%;0%;-25%" repeatCount="indefinite"></animate>
-                <animate attributeName="y" dur="24s" values="0%;50%;0%" repeatCount="indefinite"></animate>
-                <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="12s"
-                    repeatCount="indefinite"></animateTransform>
-            </rect>
-            <rect x="9.00483%" y="14.5733%" width="100%" height="100%" fill="url(#Gradient3)"
-                transform="rotate(139.903 50 50)">
-                <animate attributeName="x" dur="25s" values="0%;25%;0%" repeatCount="indefinite"></animate>
-                <animate attributeName="y" dur="12s" values="0%;25%;0%" repeatCount="indefinite"></animate>
-                <animateTransform attributeName="transform" type="rotate" from="360 50 50" to="0 50 50" dur="9s"
-                    repeatCount="indefinite"></animateTransform>
-            </rect>
-        </svg>
-    </div>
-    </div>
 
-    <!-- Include header -->
-    <header>
-        <nav>
-            <div class="logo">
-                <img src="NAMPOSH.png" alt="Namposh IT">
-            </div>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="tutorial.html">Tutorials</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a href="https://makhansinghcse.github.io/Makhan_Singh_PortFolio/">Portfolio</a></li>
-            </ul>
-            <div class="nav-extras">
-                <button id="dark-mode-toggle" class="dark-mode-toggle">🌙</button>
-                <a href="https://wa.me/7089375481" target="_blank" class="whatsapp-btn">WhatsApp</a>
-            </div>
-            <div class="burger">
-                <div class="line1"></div>
-                <div class="line2"></div>
-                <div class="line3"></div>
-            </div>
+            <!-- Top Code Brackets </> -->
+            <g filter="url(#logo3dShadow)" stroke="url(#bracketGrad)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+              <!-- Left < -->
+              <path d="M134 15L114 27.5L134 40" />
+              <!-- Center / -->
+              <path d="M165 10L155 44" />
+              <!-- Right > -->
+              <path d="M186 15L206 27.5L186 40" />
+            </g>
+
+            <!-- Bold Rounded 3D Wordmark: NAMPOSH -->
+            <g filter="url(#logo3dShadow)">
+              <text x="160" y="92" text-anchor="middle" font-family="'Fredoka', 'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="52" letter-spacing="1.5" fill="url(#namposhMainGrad)" stroke="#1E3A8A" stroke-opacity="0.25" stroke-width="1">
+                NAMPOSH
+              </text>
+              <!-- Glossy Specular Reflection Overlay -->
+              <text x="160" y="92" text-anchor="middle" font-family="'Fredoka', 'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="52" letter-spacing="1.5" fill="url(#glossHighlight)">
+                NAMPOSH
+              </text>
+            </g>
+
+            <!-- Bottom Flanked Subtitle: — IT SOLUTION — -->
+            <line x1="34" y1="111" x2="78" y2="111" stroke="#00D4C8" stroke-width="2.2" stroke-linecap="round" />
+            <text x="160" y="116" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="14.5" letter-spacing="4.2" fill="url(#namposhMainGrad)">
+              IT SOLUTION
+            </text>
+            <line x1="242" y1="111" x2="286" y2="111" stroke="#7C3AED" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+        </a>
+
+        <!-- Centered Navigation Links (Matching Reference Layout) -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-8 text-[15px] font-semibold text-slate-600">
+          <a href="#home" class="nav-link active hover:text-blue-600">Home</a>
+          <a href="#how-it-works" class="nav-link hover:text-blue-600">How It Works</a>
+          <a href="#services" class="nav-link hover:text-blue-600">Services</a>
+          <a href="#portfolio" class="nav-link hover:text-blue-600">Portfolio</a>
+          <a href="#contact-section" class="nav-link hover:text-blue-600">Contact</a>
         </nav>
-    </header>
 
-
-    <main id="main-content">
-        <div class="hero">
-            <div class="inimation">
-                <h1 class="hero-title">Namposh IT Solution Your Tech Partner</h1>
-                <p class="spaced-text">
-                    We love tech and create cool stuff online! From websites to
-                    <span class="spacer"></span>
-                    management softwares, SEO, and graphics we've got your back.
-                    <span class="spacer"></span>
-                    Our team works together to make your ideas real and make you smile!
-                </p>
-                <ul class="services-list">
-                    <li>✔️ Website Development</li>
-                    <li>✔️ Mobile App Development</li>
-                    <li>✔️ SEO Services</li>
-                    <li>✔️ Social Media Marketing</li>
-                    <li>✔️ Management Software</li>
-                    <li>✔️ ERP Solutions</li>
-                    <li>✔️ CRM Development</li>
-                    <li>✔️ Graphic Design</li>
-                    <li>✔️ UI/UX Design</li>
-                    <li>✔️ E-commerce Solutions</li>
-                    <li>✔️ Custom Software Development</li>
-                    <li>✔️ Cloud Services</li>
-                    <li>✔️ IT Support & Maintenance</li>
-                    <li>✔️ Cybersecurity Solutions</li>
-                    <li>✔️ API Development</li>
-                    <li>✔️ Data Analytics</li>
-                    <li>✔️ AI & Machine Learning Solutions</li>
-                    <li>✔️ Blockchain Development</li>
-                    <li>✔️ IoT Solutions</li>
-                    <li>✔️ Hosting Services</li>
-                </ul>
-                
-                <div class="hero-buttons">
-                    <a href="contact.html" class="btn">Contact Us</a>
-                    <a href="../Namposh Website/about.html" class="btn">Services</a>
-                </div>
-            </div>
-            <div class="s">
-                <img src="" alt="" width="40%">
-            </div>
+        <!-- Right CTA Actions (Official Portal + Gradient Get Started Pill) -->
+        <div class="hidden sm:flex items-center gap-4">
+          <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Namposh IT Solution Official Portal" class="text-sm font-bold text-slate-700 hover:text-blue-600 transition-colors">
+            Official Portal ↗
+          </a>
+          <button type="button" onclick="openConsultModal()" aria-label="Open Project Consultation Form" class="btn-brand-pill px-6 py-3 rounded-full text-sm font-bold text-white inline-flex items-center gap-2">
+            <span>Get Started</span>
+            <span>→</span>
+          </button>
         </div>
 
-    </main>
-
-    <div class="dis">
-        <div class="subdis">
-            <h1>2+</h1>
-            <p>year of work experience</p>
-        </div>
-        <div class="subdis">
-            <h1>15+</h1>
-            <p>Hourse Of Work</p>
-        </div>
-        <div class="subdis">
-            <h1>10+</h1>
-            <p>Happy Client</p>
-        </div>
-        <div class="subdis">
-            <h1>20+</h1>
-            <p>Project Done </p>
-        </div>
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-blue-50">
+          <svg id="burger-icon" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
     </div>
 
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+      <a href="#home" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-bold text-blue-600 bg-blue-50/70">Home</a>
+      <a href="#how-it-works" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-50">How It Works</a>
+      <a href="#services" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-50">Services</a>
+      <a href="#portfolio" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-50">Portfolio</a>
+      <a href="#contact-section" class="mobile-nav-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-50">Contact</a>
+      <div class="pt-3 border-t border-slate-100 flex flex-col gap-2.5">
+        <button type="button" onclick="openConsultModal()" class="btn-brand-pill w-full py-3 rounded-full text-sm font-bold text-white">
+          Get Started →
+        </button>
+        <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-full text-center text-sm font-bold text-blue-700 bg-blue-50 border border-blue-200">
+          Visit namposhitsolution.com ↗
+        </a>
+      </div>
+    </div>
+  </header>
 
-    <footer>
-        <div class="footer-container">
-            <div class="footer-logo">
-                <h2>Namposh It Solution Pvt. Ltd.</h2><br>
-                <a href="tel:+917089375481">
-                    <i class="fas fa-phone" aria-label="Call"></i>&nbsp;&nbsp;+91 7089375481
-                </a>
-                <br><br>
-                <a href="mailto:namposhitsolution@gmail.com">
-                    <i class="fas fa-envelope" aria-label="Email"></i>&nbsp;&nbsp;namposhitsolution@gmail.com
-                </a>
+  <main id="main-content">
+  <!-- =======================================================================
+       HERO SECTION: EXACT REFERENCE COLLAGE ARCHITECTURE IN OFFICIAL BRAND PALETTE
+       ======================================================================= -->
+  <section id="home" aria-labelledby="hero-heading" class="hero-ambient pt-10 pb-16 lg:pt-14 lg:pb-24 relative overflow-hidden">
+    <!-- Subtle Soft Decorative Glow Orbs Matching Logo Colors -->
+    <div class="pointer-events-none absolute -top-20 right-[12%] w-[480px] h-[480px] rounded-full bg-gradient-to-tr from-cyan-200/35 via-blue-200/30 to-violet-200/35 blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+
+        <!-- LEFT COLUMN: EYEBROW PILL, BOLD DISPLAY HEADLINE, PILL CTAs & 5 MINI TRUST BADGES -->
+        <div class="lg:col-span-5 text-center lg:text-left">
+          <!-- Eyebrow Pill -->
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-cyan-50 via-blue-50 to-violet-50 border border-blue-200/80 text-[11px] sm:text-xs font-extrabold tracking-wider uppercase text-blue-700 mb-6 shadow-xs">
+            <span class="text-cyan-500 text-sm">✦</span>
+            <span>YOUR DIGITAL &amp; AI PARTNER • BUILT FOR SCALE</span>
+          </div>
+
+          <!-- Bold Multi-Line Display Headline (Single Semantic H1) -->
+          <h1 id="hero-heading" class="font-extrabold text-4xl sm:text-5xl xl:text-[54px] tracking-tight leading-[1.09] text-slate-900 mb-6">
+            From One Idea
+            <span class="block brand-gradient-text mt-1">To Scalable AI &amp;</span>
+            <span class="block text-slate-900 mt-1">Digital Products.</span>
+          </h1>
+
+          <!-- Supporting Subheadline -->
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8">
+            Share your vision and we engineer your complete ecosystem — custom software, enterprise ERPs, AI agents, mobile apps, and cloud security. Zero friction. Measurable results.
+          </p>
+
+          <!-- Dual Pill Buttons (Matching Reference UI) -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 mb-8">
+            <button type="button" onclick="openConsultModal()" aria-label="Build Your Solution with Namposh IT Solution" class="w-full sm:w-auto btn-brand-pill px-7 py-4 rounded-full text-sm sm:text-base font-bold text-white inline-flex items-center justify-center gap-2.5">
+              <span>✦ Build Your Solution</span>
+              <span>→</span>
+            </button>
+
+            <a href="#portfolio" aria-label="Explore Namposh IT Solution Portfolio" class="w-full sm:w-auto px-7 py-4 rounded-full text-sm sm:text-base font-bold text-slate-800 bg-white hover:bg-blue-50/70 border border-slate-200 hover:border-blue-300 shadow-xs transition-all inline-flex items-center justify-center gap-2.5">
+              <span class="w-6 h-6 rounded-full brand-gradient text-white flex items-center justify-center text-[10px]">▶</span>
+              <span>Explore Portfolio</span>
+            </a>
+          </div>
+
+          <!-- Quick WhatsApp Instant Callback Mini-Form -->
+          <form id="hero-callback-form" data-form-source="Hero Quick WhatsApp Callback" aria-label="Quick WhatsApp Callback Form" class="mb-8 p-2 rounded-2xl sm:rounded-full bg-white border border-blue-200/90 shadow-card-soft flex flex-col sm:flex-row items-stretch sm:items-center gap-2 max-w-xl mx-auto lg:mx-0">
+            <input type="text" name="fullName" required placeholder="Your Name" aria-label="Your Name" class="px-4 py-2.5 text-xs sm:text-sm text-slate-800 bg-transparent focus:outline-none sm:w-36 border-b sm:border-b-0 sm:border-r border-slate-100" />
+            <input type="tel" name="phone" required placeholder="WhatsApp / Phone No." aria-label="WhatsApp or Phone Number" class="px-4 py-2.5 text-xs sm:text-sm text-slate-800 bg-transparent focus:outline-none flex-1" />
+            <button type="submit" aria-label="Send Instant Callback to WhatsApp" class="px-5 py-2.5 rounded-xl sm:rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-xs whitespace-nowrap transition-colors shadow-xs">
+              WhatsApp Callback →
+            </button>
+          </form>
+
+          <!-- Bottom 5 Feature Mini-Badges Strip (Matching Reference Bottom Left) -->
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 pt-6 border-t border-slate-200/80 text-left">
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 rounded-lg bg-cyan-50 border border-cyan-200 text-cyan-600 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              </div>
+              <span class="text-[11px] font-bold text-slate-700 leading-tight">AI-Powered Engineering</span>
             </div>
-            <div class="footer-links">
-                <div class="footer-column">
-                    <h3>USEFUL LINKS</h3>
-                    <ul>
-                        <li><a href="../Namposh Website/about.html">About</a></li>
-                        <li><a href="../Namposh Website/contact.html">Contact</a></li>
-                        <li><a href="../Namposh Website/tutorial.html">Tutorials</a></li>
-                        <li><a href="https://makhansinghcse.github.io/Makhan_Singh_PortFolio/">Portfolio</a></li>
-                    </ul>
-                </div>
-                <div class="footer-column">
-                    <h3>SERVICES</h3>
-                    <ul>
-                        <li><a href="#">Website Development</a></li>
-                        <li><a href="#">Graphics Design</a></li>
-                        <li><a href="#">Digital Marketing</a></li>
-                        <li><a href="#">On-Page SEO Setup</a></li>
-                    </ul>
-                </div>
-                <div class="footer-column">
-                    <h3>PRODUCTS</h3>
-                    <ul>
-                        <li><a href="#">Digital Marketing</a></li>
-                        <li><a href="#">On-Page SEO Setup</a></li>
-                    </ul>
-                </div>
+
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 rounded-lg bg-blue-50 border border-blue-200 text-blue-600 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+              </div>
+              <span class="text-[11px] font-bold text-slate-700 leading-tight">Custom ERP &amp; SaaS</span>
             </div>
+
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 rounded-lg bg-indigo-50 border border-indigo-200 text-indigo-600 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+              </div>
+              <span class="text-[11px] font-bold text-slate-700 leading-tight">iOS &amp; Android Apps</span>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <div class="w-8 h-8 rounded-lg bg-violet-50 border border-violet-200 text-violet-600 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
+              </div>
+              <span class="text-[11px] font-bold text-slate-700 leading-tight">Cloud &amp; DevOps</span>
+            </div>
+
+            <div class="flex items-center gap-2 col-span-2 sm:col-span-1">
+              <div class="w-8 h-8 rounded-lg bg-purple-50 border border-purple-200 text-purple-600 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              </div>
+              <span class="text-[11px] font-bold text-slate-700 leading-tight">Zero-Trust Security</span>
+            </div>
+          </div>
         </div>
-        <div class="footer-bottom">
-            <div class="footer-icon">
-                <p>&copy; Namposh All rights reserved.</p>
-            </div>
-            <div class="footer-icon">
-                <p><a href="#">Terms</a> · <a href="#">Privacy Policy</a></p>
+
+        <!-- RIGHT COLUMN: INTERACTIVE LAPTOP + MOBILE + FLOATING WIDGET COLLAGE -->
+        <div class="lg:col-span-7 relative">
+          <!-- Soft Radial Circle Backdrop Behind Devices (Matching Reference Composition) -->
+          <div class="hidden sm:block absolute inset-4 rounded-full bg-gradient-to-tr from-cyan-100/60 via-blue-100/50 to-violet-100/60 blur-2xl -z-10"></div>
+
+          <div class="relative mx-auto max-w-[660px] pt-8 pb-10 sm:px-6">
+
+            <!-- CURVED DIRECTIONAL GRADIENT ARROWS (SVG OVERLAY) -->
+            <svg aria-hidden="true" class="hidden md:block absolute inset-0 w-full h-full pointer-events-none z-20" viewBox="0 0 660 500" fill="none">
+              <defs>
+                <linearGradient id="arrowGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#00D4C8" />
+                  <stop offset="50%" stop-color="#2563EB" />
+                  <stop offset="100%" stop-color="#7C3AED" />
+                </linearGradient>
+              </defs>
+              <!-- Left Curved Arrow from Mobile to Top Widget -->
+              <path d="M115 245 C 105 185, 130 145, 175 125" stroke="url(#arrowGrad)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="1 0" />
+              <path d="M166 121 L177 124 L171 134" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+
+              <!-- Top Right Curved Arrow -->
+              <path d="M465 95 C 495 95, 515 110, 528 132" stroke="url(#arrowGrad)" stroke-width="2.4" stroke-linecap="round" />
+              <path d="M520 128 L529 134 L532 123" stroke="#7C3AED" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+
+              <!-- Bottom Right Curved Arrow -->
+              <path d="M585 370 C 598 340, 598 310, 585 282" stroke="url(#arrowGrad)" stroke-width="2.4" stroke-linecap="round" />
+              <path d="M580 291 L584 280 L593 287" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+
+            <!-- FLOATING WIDGET 1 (TOP-CENTER): AI & GROWTH RUNNING + BAR CHART -->
+            <div class="floating-widget rounded-2xl p-3.5 sm:p-4 w-60 sm:w-68 mx-auto sm:mx-0 sm:ml-24 mb-4 sm:mb-0 sm:absolute sm:-top-3 sm:left-16 z-30 animate-float-a">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <div class="flex items-center gap-1.5">
+                    <span class="w-6 h-6 rounded-lg brand-gradient text-white flex items-center justify-center text-xs font-bold">⚡</span>
+                    <span class="font-extrabold text-xs text-slate-900">AI &amp; Growth Running</span>
+                  </div>
+                  <p class="text-[10px] text-slate-500 mt-1 leading-snug">Autonomous agents &amp; SEO pipelines scaling traffic 3.4x.</p>
+                  <!-- Mini Tech Stack Icons Row -->
+                  <div class="flex items-center gap-1.5 mt-2.5">
+                    <span class="w-5 h-5 rounded-full bg-cyan-100 text-cyan-700 font-bold text-[9px] flex items-center justify-center">AI</span>
+                    <span class="w-5 h-5 rounded-full bg-blue-100 text-blue-700 font-bold text-[9px] flex items-center justify-center">JS</span>
+                    <span class="w-5 h-5 rounded-full bg-indigo-100 text-indigo-700 font-bold text-[9px] flex items-center justify-center">PY</span>
+                    <span class="w-5 h-5 rounded-full bg-violet-100 text-violet-700 font-bold text-[9px] flex items-center justify-center">☁</span>
+                  </div>
+                </div>
+                <!-- Mini Gradient Rising Chart -->
+                <div class="flex items-end gap-1 h-14 pt-2 shrink-0">
+                  <span class="w-2 h-5 rounded-t bg-cyan-300"></span>
+                  <span class="w-2 h-8 rounded-t bg-blue-400"></span>
+                  <span class="w-2 h-10 rounded-t bg-indigo-500"></span>
+                  <span class="w-2 h-13 rounded-t brand-gradient animate-pulse-bar"></span>
+                </div>
+              </div>
             </div>
 
-            <div class="footer-social">
-                <a
-                    href="https://www.justdial.com/Morena/Namposh-It-Solution/9999P7532-7532-240412131221-U9N6_BZDET?srcterm=Namposh%2520It%2520Solution&predocid=9999P7532.7532.240531225854.D6F5"><i
-                        class="fab fa-twitter" aria-label="Twitter"></i></a>
-                <a href=""><i class="fab fa-google" aria-label="Google"></i></a>
-                <a href="https://www.facebook.com/profile.php?id=61558604662529&mibextid=ZbWKwL"><i
-                        class="fab fa-facebook-f" aria-label="Facebook"></i></a>
-                <a href="https://www.instagram.com/namposh_it_solution?igsh=MXV2dWo2OGJmOW9nYQ=="><i
-                        class="fab fa-instagram" aria-label="Instagram"></i></a>
-                <a href="https://www.linkedin.com/company/namposh-it-solution/"><i class="fab fa-linkedin-in"
-                        aria-label="LinkedIn"></i></a>
+            <!-- FLOATING WIDGET 2 (TOP-RIGHT): LIVE DELIVERY & ACTIVE PROJECTS -->
+            <div class="hidden sm:block floating-widget rounded-2xl p-3.5 w-52 absolute top-2 -right-2 z-30 animate-float-b">
+              <div class="flex items-center gap-2 mb-2.5">
+                <div class="w-7 h-7 rounded-lg bg-blue-50 border border-blue-200 text-blue-600 flex items-center justify-center font-bold text-xs">
+                  &lt;/&gt;
+                </div>
+                <div>
+                  <div class="font-extrabold text-xs text-slate-900">Active Sprints</div>
+                  <div class="text-[10px] text-slate-400">Real-time CI/CD status</div>
+                </div>
+              </div>
+              <div class="space-y-1.5 text-[11px]">
+                <div class="flex items-center justify-between bg-slate-50 px-2.5 py-1 rounded-lg">
+                  <span class="font-semibold text-slate-700">● Live Deployed</span>
+                  <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 font-bold text-[10px]">150+</span>
+                </div>
+                <div class="flex items-center justify-between bg-slate-50 px-2.5 py-1 rounded-lg">
+                  <span class="font-semibold text-slate-700">● AI Agents</span>
+                  <span class="px-2 py-0.5 rounded-full bg-cyan-100 text-cyan-700 font-bold text-[10px]">24/7</span>
+                </div>
+                <div class="flex items-center justify-between bg-slate-50 px-2.5 py-1 rounded-lg">
+                  <span class="font-semibold text-slate-700">● Uptime SLA</span>
+                  <span class="px-2 py-0.5 rounded-full bg-violet-100 text-violet-700 font-bold text-[10px]">99.9%</span>
+                </div>
+              </div>
             </div>
 
+            <!-- CENTER MAIN INTERACTIVE MACBOOK PRO MOCKUP -->
+            <div class="relative z-10 mx-auto sm:mt-20 max-w-[500px]">
+              <!-- Laptop Screen Frame -->
+              <div class="rounded-t-2xl bg-slate-900 p-2.5 sm:p-3 shadow-2xl border border-slate-700">
+                <!-- Camera Notch -->
+                <div class="w-16 h-1.5 bg-slate-800 rounded-full mx-auto mb-2"></div>
+
+                <!-- Screen Viewport -->
+                <div class="bg-white rounded-xl overflow-hidden border border-slate-200">
+                  <!-- Mini Browser Header with Official Namposh Logo -->
+                  <div class="px-3.5 py-2.5 bg-white border-b border-slate-100 flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-1.5">
+                      <span class="font-extrabold text-[11px] brand-gradient-text tracking-tight">&lt;/&gt; NAMPOSH</span>
+                    </div>
+                    <div class="flex-1 max-w-[190px] bg-slate-100 rounded-full px-3 py-1 text-[10px] text-slate-400 flex items-center justify-between">
+                      <span>Search AI, ERP, Apps...</span>
+                      <span class="text-blue-600 font-bold">⌕</span>
+                    </div>
+                    <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="text-[10px] font-bold text-blue-600 hover:underline">
+                      Portal ↗
+                    </a>
+                  </div>
+
+                  <!-- Laptop Hero Banner (Cyan -> Blue -> Violet Gradient) -->
+                  <div class="brand-gradient p-4 sm:p-5 text-white relative overflow-hidden">
+                    <div class="relative z-10 max-w-[70%]">
+                      <span class="inline-block px-2 py-0.5 rounded bg-white/20 text-[9px] font-bold uppercase tracking-wider mb-1">
+                        Enterprise &amp; AI Studio
+                      </span>
+                      <h3 class="font-extrabold text-base sm:text-lg leading-tight">
+                        Intelligent Solutions For a Digital World
+                      </h3>
+                      <button type="button" onclick="openConsultModal()" class="mt-2.5 px-3.5 py-1.5 rounded-full bg-white text-blue-700 font-extrabold text-[10px] shadow-sm hover:scale-105 transition-transform">
+                        Start Project →
+                      </button>
+                    </div>
+                    <!-- Decorative 3D Code Ring inside Banner -->
+                    <div class="absolute -right-4 -bottom-6 w-28 h-28 rounded-full border-8 border-white/20 flex items-center justify-center font-mono font-extrabold text-xl text-white/80">
+                      &lt;/&gt;
+                    </div>
+                  </div>
+
+                  <!-- Interactive Mini Category Tabs inside Laptop -->
+                  <div class="px-3.5 pt-3 pb-2 bg-slate-50/70 border-b border-slate-100 flex items-center justify-between gap-1 text-[10px] font-bold">
+                    <button type="button" onclick="switchLaptopTab('ai')" class="laptop-tab active px-2.5 py-1 rounded-lg bg-blue-600 text-white transition-colors">AI Agents</button>
+                    <button type="button" onclick="switchLaptopTab('erp')" class="laptop-tab px-2.5 py-1 rounded-lg text-slate-600 hover:bg-blue-50 transition-colors">Cloud ERP</button>
+                    <button type="button" onclick="switchLaptopTab('apps')" class="laptop-tab px-2.5 py-1 rounded-lg text-slate-600 hover:bg-blue-50 transition-colors">Web &amp; Apps</button>
+                    <button type="button" onclick="switchLaptopTab('sec')" class="laptop-tab px-2.5 py-1 rounded-lg text-slate-600 hover:bg-blue-50 transition-colors">Cybersecurity</button>
+                  </div>
+
+                  <!-- Dynamic 3-Card Mini Grid inside Laptop -->
+                  <div id="laptop-cards-grid" class="p-3.5 grid grid-cols-3 gap-2.5 bg-white">
+                    <!-- Populated via JS -->
+                  </div>
+                </div>
+              </div>
+
+              <!-- MacBook Aluminum Base Lip -->
+              <div class="h-3.5 bg-gradient-to-b from-slate-200 via-slate-300 to-slate-400 rounded-b-2xl mx-[-14px] shadow-lg flex items-center justify-center">
+                <div class="w-16 h-1 bg-slate-400/80 rounded-full"></div>
+              </div>
+            </div>
+
+            <!-- OVERLAPPING BOTTOM-LEFT MOBILE PHONE MOCKUP (MATCHING REFERENCE) -->
+            <div class="floating-widget rounded-[28px] p-2 w-40 sm:w-44 bg-slate-900 border-2 border-slate-800 shadow-2xl mt-6 sm:mt-0 sm:absolute sm:bottom-2 sm:left-3 z-30 animate-float-c">
+              <div class="bg-white rounded-[20px] overflow-hidden">
+                <!-- Phone Status Bar -->
+                <div class="px-3 py-2 bg-slate-50 border-b border-slate-100 flex items-center justify-between">
+                  <span class="font-extrabold text-[9px] brand-gradient-text">&lt;/&gt; NAMPOSH</span>
+                  <span class="w-2 h-2 rounded-full bg-cyan-500"></span>
+                </div>
+                <!-- Mini Mobile App Preview -->
+                <div class="p-3 text-center">
+                  <div class="w-12 h-12 mx-auto rounded-2xl brand-gradient text-white flex items-center justify-center font-extrabold text-sm shadow-md mb-2">
+                    ERP
+                  </div>
+                  <div class="font-extrabold text-xs text-slate-900">Itkendra Mobile</div>
+                  <div class="text-[10px] text-slate-500 mt-0.5">iOS &amp; Android Suite</div>
+                  <div class="text-[10px] font-bold text-amber-500 mt-1">★★★★★ <span class="text-slate-400">(150+)</span></div>
+                  <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="mt-2.5 block w-full py-1.5 rounded-full brand-gradient text-white font-bold text-[10px]">
+                    Live Demo ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- FLOATING WIDGET 3 (MIDDLE-RIGHT): CLIENT METRICS -->
+            <div class="hidden sm:block floating-widget rounded-2xl p-3.5 w-48 absolute top-44 -right-3 z-30 animate-float-a">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="w-6 h-6 rounded-lg bg-violet-100 text-violet-700 flex items-center justify-center font-bold text-xs">★</span>
+                <span class="font-extrabold text-xs text-slate-900">Client Impact</span>
+              </div>
+              <div class="space-y-1.5 text-[10px] font-bold">
+                <div class="flex justify-between items-center text-slate-600">
+                  <span>Satisfaction</span>
+                  <span class="px-2 py-0.5 rounded bg-cyan-100 text-cyan-800">100%</span>
+                </div>
+                <div class="flex justify-between items-center text-slate-600">
+                  <span>Global Clients</span>
+                  <span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800">150+</span>
+                </div>
+                <div class="flex justify-between items-center text-slate-600">
+                  <span>Experience</span>
+                  <span class="px-2 py-0.5 rounded bg-violet-100 text-violet-800">05+ Yrs</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- FLOATING WIDGET 4 (BOTTOM-RIGHT): CLOUD & SECURITY BADGES (MATCHING PAYMENTS CARD) -->
+            <div class="hidden sm:block floating-widget rounded-2xl p-3.5 w-56 absolute -bottom-2 right-2 z-30 animate-float-b">
+              <div class="flex items-center gap-2 mb-2">
+                <div class="w-6 h-6 rounded-lg brand-gradient text-white flex items-center justify-center text-xs font-bold">🛡</div>
+                <div>
+                  <div class="font-extrabold text-xs text-slate-900">Cloud &amp; Security</div>
+                  <div class="text-[9px] text-slate-400">Enterprise-grade compliance</div>
+                </div>
+              </div>
+              <div class="grid grid-cols-4 gap-1.5 pt-1">
+                <span class="py-1 rounded bg-cyan-50 border border-cyan-200 text-center font-extrabold text-[9px] text-cyan-700">AWS</span>
+                <span class="py-1 rounded bg-blue-50 border border-blue-200 text-center font-extrabold text-[9px] text-blue-700">SSL</span>
+                <span class="py-1 rounded bg-indigo-50 border border-indigo-200 text-center font-extrabold text-[9px] text-indigo-700">SOC2</span>
+                <span class="py-1 rounded bg-violet-50 border border-violet-200 text-center font-extrabold text-[9px] text-violet-700">AI+</span>
+              </div>
+            </div>
+
+          </div>
         </div>
-    </footer>
+      </div>
+    </div>
+  </section>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
-        integrity="sha512-..." crossorigin="anonymous" />
+  <!-- =======================================================================
+       HOW IT WORKS: 4-STEP ENGINEERING & DELIVERY PROCESS
+       ======================================================================= -->
+  <section id="how-it-works" aria-labelledby="how-heading" class="py-16 lg:py-24 bg-white border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-cyan-50 border border-cyan-200 text-cyan-800 font-extrabold text-xs uppercase tracking-wider mb-3">
+          Agile Blueprint • Zero Friction
+        </span>
+        <h2 id="how-heading" class="font-extrabold text-3xl sm:text-4xl text-slate-900">
+          From Idea To Production In <span class="brand-gradient-text">4 Proven Steps</span>
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-3">
+          Transparent sprints, rapid prototyping, and enterprise-grade deployment engineered for speed and long-term scalability.
+        </p>
+      </div>
 
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+        <article class="floating-widget rounded-2xl p-6 relative">
+          <div class="w-11 h-11 rounded-2xl brand-gradient text-white font-extrabold text-sm flex items-center justify-center shadow-md mb-4">01</div>
+          <h3 class="font-extrabold text-lg text-slate-900 mb-2">Discovery &amp; AI Audit</h3>
+          <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+            We map your business goals, technical architecture, and AI automation ROI into a clear sprint roadmap.
+          </p>
+        </article>
 
-    <script src="script.js"></script>
+        <article class="floating-widget rounded-2xl p-6 relative">
+          <div class="w-11 h-11 rounded-2xl brand-gradient text-white font-extrabold text-sm flex items-center justify-center shadow-md mb-4">02</div>
+          <h3 class="font-extrabold text-lg text-slate-900 mb-2">UI/UX &amp; Wireframing</h3>
+          <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+            Interactive Figma prototypes designed for maximum conversion, accessibility, and effortless user adoption.
+          </p>
+        </article>
+
+        <article class="floating-widget rounded-2xl p-6 relative">
+          <div class="w-11 h-11 rounded-2xl brand-gradient text-white font-extrabold text-sm flex items-center justify-center shadow-md mb-4">03</div>
+          <h3 class="font-extrabold text-lg text-slate-900 mb-2">Full-Stack &amp; AI Build</h3>
+          <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+            Clean, modular code across web, mobile apps, custom ERPs, and LLM agents with weekly live staging demos.
+          </p>
+        </article>
+
+        <article class="floating-widget rounded-2xl p-6 relative">
+          <div class="w-11 h-11 rounded-2xl brand-gradient text-white font-extrabold text-sm flex items-center justify-center shadow-md mb-4">04</div>
+          <h3 class="font-extrabold text-lg text-slate-900 mb-2">Launch, VAPT &amp; Scale</h3>
+          <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+            Zero-downtime cloud deployment, security hardening, SEO optimization, and 24/7 SLA engineering support.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       CORE SERVICES SECTION (WITH DIRECT WHATSAPP QUOTE TRIGGERS)
+       ======================================================================= -->
+  <section id="services" aria-labelledby="services-heading" class="py-16 lg:py-24 bg-iceSurface border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
+        <div>
+          <span class="inline-block px-3.5 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 font-extrabold text-xs uppercase tracking-wider mb-3">
+            End-To-End Capabilities
+          </span>
+          <h2 id="services-heading" class="font-extrabold text-3xl sm:text-4xl text-slate-900">
+            Enterprise Software &amp; <span class="brand-gradient-text">AI Engineering Services</span>
+          </h2>
+        </div>
+        <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="text-sm font-extrabold text-blue-600 hover:text-violet-700 inline-flex items-center gap-1.5">
+          <span>View All Services on namposhitsolution.com</span>
+          <span>↗</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+        <!-- Service 1 -->
+        <article class="floating-widget rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-cyan-50 border border-cyan-200 text-cyan-600 flex items-center justify-center font-extrabold text-lg mb-4">🤖</div>
+            <h3 class="font-extrabold text-xl text-slate-900 mb-2">AI Solutions &amp; Autonomous Agents</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mb-5">
+              Custom LLM chatbots, RAG knowledge assistants, voice AI agents, and predictive workflow automation built for your business data.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="openConsultModal('AI Solutions & Autonomous Agents')" class="text-xs font-extrabold text-blue-600 hover:text-violet-700">Get WhatsApp Quote →</button>
+            <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-slate-400 hover:text-blue-600">Details ↗</a>
+          </div>
+        </article>
+
+        <!-- Service 2 -->
+        <article class="floating-widget rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-blue-50 border border-blue-200 text-blue-600 flex items-center justify-center font-extrabold text-lg mb-4">⚙️</div>
+            <h3 class="font-extrabold text-xl text-slate-900 mb-2">Custom Software &amp; Cloud ERP</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mb-5">
+              Tailored school ERPs, CRM suites, inventory billing engines, and multi-branch SaaS platforms engineered for high concurrency.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="openConsultModal('Custom Software & Cloud ERP')" class="text-xs font-extrabold text-blue-600 hover:text-violet-700">Get WhatsApp Quote →</button>
+            <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-slate-400 hover:text-blue-600">Details ↗</a>
+          </div>
+        </article>
+
+        <!-- Service 3 -->
+        <article class="floating-widget rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-indigo-50 border border-indigo-200 text-indigo-600 flex items-center justify-center font-extrabold text-lg mb-4">🌐</div>
+            <h3 class="font-extrabold text-xl text-slate-900 mb-2">Web &amp; E-Commerce Platforms</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mb-5">
+              Blazing-fast corporate websites, headless e-commerce storefronts, and SEO-first portals built with Next.js, React, and Laravel.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="openConsultModal('Web & E-Commerce Platforms')" class="text-xs font-extrabold text-blue-600 hover:text-violet-700">Get WhatsApp Quote →</button>
+            <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-slate-400 hover:text-blue-600">Details ↗</a>
+          </div>
+        </article>
+
+        <!-- Service 4 -->
+        <article class="floating-widget rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-violet-50 border border-violet-200 text-violet-600 flex items-center justify-center font-extrabold text-lg mb-4">📱</div>
+            <h3 class="font-extrabold text-xl text-slate-900 mb-2">iOS &amp; Android Mobile Apps</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mb-5">
+              Cross-platform Flutter and native mobile applications with real-time push notifications, UPI/payment gateways, and offline sync.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="openConsultModal('iOS & Android Mobile Apps')" class="text-xs font-extrabold text-blue-600 hover:text-violet-700">Get WhatsApp Quote →</button>
+            <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-slate-400 hover:text-blue-600">Details ↗</a>
+          </div>
+        </article>
+
+        <!-- Service 5 -->
+        <article class="floating-widget rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-purple-50 border border-purple-200 text-purple-600 flex items-center justify-center font-extrabold text-lg mb-4">🛡️</div>
+            <h3 class="font-extrabold text-xl text-slate-900 mb-2">Cybersecurity &amp; Cloud DevOps</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mb-5">
+              VAPT security audits, zero-trust cloud architecture on AWS/Azure, CI/CD pipelines, and 24/7 threat monitoring with 99.9% SLA.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="openConsultModal('Cybersecurity & Cloud DevOps')" class="text-xs font-extrabold text-blue-600 hover:text-violet-700">Get WhatsApp Quote →</button>
+            <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-slate-400 hover:text-blue-600">Details ↗</a>
+          </div>
+        </article>
+
+        <!-- Service 6 -->
+        <article class="floating-widget rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-sky-50 border border-sky-200 text-sky-600 flex items-center justify-center font-extrabold text-lg mb-4">📈</div>
+            <h3 class="font-extrabold text-xl text-slate-900 mb-2">UI/UX Design &amp; Technical SEO</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mb-5">
+              Conversion-engineered brand identities, design systems, Core Web Vitals optimization, and schema-driven organic search growth.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="openConsultModal('UI/UX Design & Technical SEO')" class="text-xs font-extrabold text-blue-600 hover:text-violet-700">Get WhatsApp Quote →</button>
+            <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-slate-400 hover:text-blue-600">Details ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       INTERACTIVE 9-PROJECT PORTFOLIO SHOWCASE
+       ======================================================================= -->
+  <section id="portfolio" aria-labelledby="portfolio-heading" class="py-16 lg:py-24 bg-white border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10 reveal">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-violet-50 border border-violet-200 text-violet-700 font-extrabold text-xs uppercase tracking-wider mb-3">
+          150+ Global Deployments
+        </span>
+        <h2 id="portfolio-heading" class="font-extrabold text-3xl sm:text-4xl text-slate-900">
+          Featured <span class="brand-gradient-text">Client Case Studies</span>
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-3">
+          Filter across AI, FinTech, Enterprise ERP, Web &amp; Healthcare platforms engineered by Namposh IT Solution.
+        </p>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 mb-10 reveal" role="tablist" aria-label="Portfolio Categories">
+        <button type="button" data-cat="all" class="port-filter-btn btn-brand-pill px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold text-white transition-all">All Projects (9)</button>
+        <button type="button" data-cat="ai" class="port-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-blue-300 transition-all">AI &amp; FinTech</button>
+        <button type="button" data-cat="erp" class="port-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-blue-300 transition-all">Enterprise &amp; ERP</button>
+        <button type="button" data-cat="web" class="port-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-blue-300 transition-all">Web &amp; Luxury</button>
+        <button type="button" data-cat="health" class="port-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-blue-300 transition-all">Healthcare</button>
+      </div>
+
+      <!-- Dynamic Portfolio Grid -->
+      <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 reveal">
+        <!-- Populated via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       CLIENT TESTIMONIALS & SOCIAL PROOF
+       ======================================================================= -->
+  <section aria-labelledby="testimonials-heading" class="py-16 lg:py-20 bg-iceSurface border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 font-extrabold text-xs uppercase tracking-wider mb-3">
+          100% Client Satisfaction
+        </span>
+        <h2 id="testimonials-heading" class="font-extrabold text-3xl sm:text-4xl text-slate-900">
+          Trusted By Founders &amp; <span class="brand-gradient-text">Global Enterprises</span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+        <article class="floating-widget rounded-2xl p-6">
+          <div class="text-amber-400 text-sm font-bold mb-3">★★★★★</div>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">
+            “Namposh IT Solution transformed our multi-school operations with Itkendra ERP and mobile apps. Fee reconciliation and parent engagement improved overnight.”
+          </p>
+          <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+            <div class="w-10 h-10 rounded-full brand-gradient text-white font-extrabold text-xs flex items-center justify-center">IK</div>
+            <div>
+              <div class="font-extrabold text-sm text-slate-900">Director, Itkendra Education</div>
+              <div class="text-xs text-slate-500">Enterprise Ed-Tech ERP</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="floating-widget rounded-2xl p-6">
+          <div class="text-amber-400 text-sm font-bold mb-3">★★★★★</div>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">
+            “Their AI engineering and cloud security team delivered sub-second anomaly detection for our trading workflows without slowing down user onboarding.”
+          </p>
+          <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+            <div class="w-10 h-10 rounded-full brand-gradient text-white font-extrabold text-xs flex items-center justify-center">FG</div>
+            <div>
+              <div class="font-extrabold text-sm text-slate-900">Operations Lead, Fortyfi Global</div>
+              <div class="text-xs text-slate-500">Corporate SaaS &amp; Automation</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="floating-widget rounded-2xl p-6">
+          <div class="text-amber-400 text-sm font-bold mb-3">★★★★★</div>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">
+            “From UI/UX design to lightning-fast mobile performance, Namposh elevated our Sydney studio’s digital presence and doubled qualified event inquiries.”
+          </p>
+          <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+            <div class="w-10 h-10 rounded-full brand-gradient text-white font-extrabold text-xs flex items-center justify-center">DS</div>
+            <div>
+              <div class="font-extrabold text-sm text-slate-900">Creative Founder, Dacoration</div>
+              <div class="text-xs text-slate-500">Sydney, Australia</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       DEDICATED CONSULTATION & PROJECT INQUIRY SECTION (AUTO-SENDS TO WHATSAPP)
+       ======================================================================= -->
+  <section id="contact-section" aria-labelledby="contact-heading" class="py-16 lg:py-24 bg-iceSurface border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl brand-gradient p-6 sm:p-10 lg:p-14 text-white shadow-2xl relative overflow-hidden reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start relative z-10">
+          <!-- Left Column: Value Proposition + Headquarters Info -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="inline-block px-3.5 py-1 rounded-full bg-white/20 text-white font-bold text-xs uppercase tracking-wider mb-4">
+                Direct WhatsApp Engineering Desk
+              </span>
+              <h2 id="contact-heading" class="font-extrabold text-3xl sm:text-4xl leading-tight mb-4">
+                Get a Free AI &amp; Project Consultation
+              </h2>
+              <p class="text-blue-50 text-sm sm:text-base leading-relaxed">
+                Fill out your project requirements and your complete inquiry is formatted and sent directly to our lead architect on WhatsApp (<strong class="underline">+91 7089375481</strong>) for instant response.
+              </p>
+            </div>
+
+            <!-- Corporate Office Card -->
+            <div class="bg-white/12 backdrop-blur-md border border-white/25 rounded-2xl p-5 space-y-3 text-xs sm:text-sm text-blue-50">
+              <div class="flex items-center justify-between border-b border-white/20 pb-2.5">
+                <span class="font-extrabold text-white text-sm">Headquarters &amp; Direct Support</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-400/25 text-emerald-100 font-bold text-[11px]">24/7 Active</span>
+              </div>
+              <p><strong class="text-white">Office:</strong> Char Shahar Ka Naka, Sharma Farm Road, Gwalior, MP - 474001, India</p>
+              <p><strong class="text-white">WhatsApp &amp; Call:</strong> <a href="https://wa.me/917089375481" target="_blank" rel="noopener noreferrer" class="underline font-bold text-white">+91 7089375481</a> | <a href="tel:+918103142784" class="underline font-semibold text-white">+91 8103142784</a></p>
+              <p><strong class="text-white">Email:</strong> <a href="mailto:namposhitsolution@gmail.com" class="underline font-semibold text-white">namposhitsolution@gmail.com</a></p>
+              <p><strong class="text-white">Official Portal:</strong> <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="underline font-bold text-white">https://namposhitsolution.com/ ↗</a></p>
+            </div>
+          </div>
+
+          <!-- Right Column: Full Dedicated Lead Capture Form -->
+          <div class="lg:col-span-7 bg-white text-slate-900 rounded-2xl sm:rounded-3xl p-6 sm:p-8 shadow-2xl">
+            <div class="flex items-center justify-between mb-5">
+              <div>
+                <h3 class="font-extrabold text-xl sm:text-2xl text-slate-900">Tell Us About Your Project</h3>
+                <p class="text-slate-500 text-xs sm:text-sm mt-0.5">All details will be sent directly to WhatsApp <strong>+91 7089375481</strong></p>
+              </div>
+              <span class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 font-bold text-xs">
+                ● Instant WhatsApp Sync
+              </span>
+            </div>
+
+            <form id="main-consultation-form" data-form-source="Main Page Consultation Form" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="main-name" class="block text-xs font-bold text-slate-700 mb-1.5">Full Name *</label>
+                  <input id="main-name" name="fullName" type="text" required placeholder="e.g. Aarav Verma" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/15" />
+                </div>
+                <div>
+                  <label for="main-phone" class="block text-xs font-bold text-slate-700 mb-1.5">Phone / WhatsApp Number *</label>
+                  <input id="main-phone" name="phone" type="tel" required placeholder="+91 98765 43210" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/15" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                  <label for="main-email" class="block text-xs font-bold text-slate-700 mb-1.5">Email Address *</label>
+                  <input id="main-email" name="email" type="email" required placeholder="you@company.com" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/15" />
+                </div>
+                <div>
+                  <label for="main-service" class="block text-xs font-bold text-slate-700 mb-1.5">Service Required *</label>
+                  <select id="main-service" name="service" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/15">
+                    <option value="AI Solutions & Autonomous Agents">AI Solutions &amp; Autonomous Agents</option>
+                    <option value="Custom Software & Cloud ERP">Custom Software &amp; Cloud ERP</option>
+                    <option value="Website / SaaS / E-Commerce">Website / SaaS / E-Commerce</option>
+                    <option value="iOS & Android Mobile App">iOS &amp; Android Mobile App</option>
+                    <option value="Cybersecurity & Cloud DevOps">Cybersecurity &amp; Cloud DevOps</option>
+                    <option value="UI/UX Design & Digital Growth">UI/UX Design &amp; Digital Growth</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="main-budget" class="block text-xs font-bold text-slate-700 mb-1.5">Budget Range</label>
+                  <select id="main-budget" name="budget" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/15">
+                    <option value="₹3,000 – ₹15,000 ($35 – $165)">₹3,000 – ₹15,000 ($35 – $165)</option>
+                    <option value="₹15,000 – ₹50,000 ($165 – $540)" selected>₹15,000 – ₹50,000 ($165 – $540)</option>
+                    <option value="₹50,000 – ₹1,50,000 ($540 – $1,625)">₹50,000 – ₹1,50,000 ($540 – $1,625)</option>
+                    <option value="₹1,50,000 – ₹5,00,000 ($1,625 – $5,400)">₹1,50,000 – ₹5,00,000 ($1,625 – $5,400)</option>
+                    <option value="₹5,00,000+ / Enterprise Custom ($5,400+)">₹5,00,000+ / Enterprise Custom ($5,400+)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="main-details" class="block text-xs font-bold text-slate-700 mb-1.5">Project Details &amp; Goals *</label>
+                <textarea id="main-details" name="details" rows="3" required placeholder="Describe your idea, features required, timeline, or target audience..." class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/15"></textarea>
+              </div>
+
+              <div class="flex flex-col sm:flex-row items-center gap-3 pt-1">
+                <button type="submit" aria-label="Send Project Inquiry to WhatsApp +91 7089375481" class="w-full sm:flex-1 btn-brand-pill py-4 px-6 rounded-full text-white font-extrabold text-sm sm:text-base inline-flex items-center justify-center gap-2">
+                  <span>Send Inquiry on WhatsApp (+91 7089375481)</span>
+                  <span>→</span>
+                </button>
+                <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-4 rounded-full border border-slate-200 hover:border-blue-300 text-slate-700 font-bold text-xs sm:text-sm text-center">
+                  Explore Portal ↗
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- =======================================================================
+       FOOTER WITH OFFICIAL LOGO & PORTAL LINKS
+       ======================================================================= -->
+  <footer class="bg-white border-t border-slate-200/80 pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-slate-100">
+        <div>
+          <!-- Compact Official Logo in Footer -->
+          <a href="#home" class="inline-flex items-center gap-2.5">
+            <span class="w-9 h-9 rounded-xl brand-gradient text-white font-extrabold text-sm flex items-center justify-center shadow-sm">&lt;/&gt;</span>
+            <div>
+              <span class="font-logo font-bold text-xl brand-gradient-text tracking-wide block leading-none">NAMPOSH</span>
+              <span class="text-[10px] font-extrabold tracking-[0.25em] text-slate-500 uppercase">IT SOLUTION</span>
+            </div>
+          </a>
+          <p class="text-slate-500 text-xs sm:text-sm mt-2.5 max-w-md">
+            Intelligent Solutions for a Digital World — Custom Software, Enterprise ERP, AI Agents, Mobile Apps &amp; Cybersecurity.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-5 text-xs sm:text-sm font-bold text-slate-600">
+          <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600">Main Website ↗</a>
+          <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600">AI &amp; Software ↗</a>
+          <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600">Portfolio ↗</a>
+          <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600">Careers ↗</a>
+          <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600">Contact ↗</a>
+        </div>
+      </div>
+
+      <!-- Compact Footer Quick WhatsApp Lead Widget -->
+      <div class="py-6 border-b border-slate-100 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
+        <div>
+          <h3 class="font-extrabold text-sm text-slate-900">Need an Instant Callback or Proposal on WhatsApp?</h3>
+          <p class="text-xs text-slate-500">Drop your number and service interest — sent straight to <strong>+91 7089375481</strong>.</p>
+        </div>
+        <form id="footer-quick-form" data-form-source="Footer Quick Quote Form" class="w-full lg:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
+          <input type="text" name="fullName" required placeholder="Your Name" aria-label="Footer Quick Form Name" class="px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:border-blue-500" />
+          <input type="tel" name="phone" required placeholder="WhatsApp Number" aria-label="Footer Quick Form Phone" class="px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs focus:outline-none focus:border-blue-500" />
+          <select name="service" aria-label="Footer Quick Form Service" class="px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs bg-white focus:outline-none focus:border-blue-500">
+            <option value="Website / SaaS Development">Website / SaaS</option>
+            <option value="AI Agent / Chatbot">AI Agent / Chatbot</option>
+            <option value="Custom Software / ERP">Custom Software / ERP</option>
+            <option value="Mobile App (iOS & Android)">Mobile App</option>
+          </select>
+          <button type="submit" class="btn-brand-pill px-5 py-2.5 rounded-xl text-white font-bold text-xs whitespace-nowrap">
+            Send to WhatsApp →
+          </button>
+        </form>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+        <p>© 2026 Namposh IT Solution. All rights reserved.</p>
+        <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="font-bold text-blue-600 hover:underline">
+          https://namposhitsolution.com/ ↗
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING QUICK ACTION BAR -->
+  <div class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5">
+    <a href="https://wa.me/917089375481?text=Hello%20Namposh%20IT%20Solution%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp +91 7089375481" class="px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm shadow-lg transition-transform hover:scale-105 inline-flex items-center gap-1.5">
+      <span>💬 WhatsApp</span>
+    </a>
+    <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Namposh IT Solution Main Site" class="btn-brand-pill px-4 py-3 rounded-full text-white font-bold text-xs sm:text-sm shadow-lg transition-transform hover:scale-105">
+      Main Site ↗
+    </a>
+  </div>
+
+  <!-- WHATSAPP SUBMISSION CONFIRMATION TOAST (WITH FALLBACK BUTTON) -->
+  <div id="wa-toast" role="status" aria-live="polite" class="fixed bottom-20 right-5 z-50 hidden max-w-sm w-[calc(100vw-2.5rem)] bg-white border border-emerald-200 rounded-2xl p-4 shadow-2xl">
+    <div class="flex items-start justify-between gap-3">
+      <div class="flex items-start gap-2.5">
+        <span class="w-8 h-8 rounded-xl bg-emerald-100 text-emerald-700 font-extrabold flex items-center justify-center shrink-0">✓</span>
+        <div>
+          <div class="font-extrabold text-sm text-slate-900">Opening WhatsApp (+91 7089375481)</div>
+          <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">
+            Your formatted inquiry is ready! If WhatsApp didn't open automatically, tap the button below.
+          </p>
+          <div class="mt-2.5 flex items-center gap-2">
+            <a id="wa-fallback-link" href="https://wa.me/917089375481" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs shadow-xs">
+              Open WhatsApp Chat ↗
+            </a>
+            <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-blue-600 hover:underline">
+              Visit Portal ↗
+            </a>
+          </div>
+        </div>
+      </div>
+      <button type="button" onclick="hideWaToast()" aria-label="Dismiss notification" class="text-slate-400 hover:text-slate-700 font-bold text-sm">✕</button>
+    </div>
+  </div>
+
+  <!-- CASE STUDY DETAIL MODAL -->
+  <div id="case-modal" role="dialog" aria-modal="true" aria-label="Case Study Details" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative my-8">
+      <button type="button" onclick="closeCaseModal()" aria-label="Close Case Study Modal" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold flex items-center justify-center absolute top-5 right-5">
+        ✕
+      </button>
+      <div id="case-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- CONSULTATION MODAL (AUTO-SENDS ALL FILLED FIELDS TO +91 7089375481 WHATSAPP) -->
+  <div id="consult-modal" role="dialog" aria-modal="true" aria-labelledby="modal-heading" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative my-8">
+      <button type="button" onclick="closeConsultModal()" aria-label="Close Modal" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold flex items-center justify-center absolute top-5 right-5">
+        ✕
+      </button>
+
+      <span class="inline-block px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 font-extrabold text-[11px] uppercase tracking-wider mb-2">
+        Direct WhatsApp Dispatch (+91 7089375481)
+      </span>
+      <h3 id="modal-heading" class="font-extrabold text-2xl text-slate-900 mb-1">Start Your Project</h3>
+      <p class="text-slate-500 text-xs sm:text-sm mb-5">
+        Fill in your details below to send your project brief directly to our WhatsApp desk or visit <strong class="text-blue-600">namposhitsolution.com</strong>.
+      </p>
+
+      <form id="consult-form" data-form-source="Consultation & Quote Modal" class="space-y-3.5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="c-name" class="block text-xs font-bold text-slate-700 mb-1">Full Name *</label>
+            <input id="c-name" name="fullName" type="text" required placeholder="e.g. Rohan Sharma" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-blue-500" />
+          </div>
+          <div>
+            <label for="c-phone" class="block text-xs font-bold text-slate-700 mb-1">WhatsApp / Phone *</label>
+            <input id="c-phone" name="phone" type="tel" required placeholder="+91 98765 43210" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-blue-500" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="c-email" class="block text-xs font-bold text-slate-700 mb-1">Email Address *</label>
+            <input id="c-email" name="email" type="email" required placeholder="you@company.com" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-blue-500" />
+          </div>
+          <div>
+            <label for="c-budget" class="block text-xs font-bold text-slate-700 mb-1">Estimated Budget</label>
+            <select id="c-budget" name="budget" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:border-blue-500">
+              <option value="₹3,000 – ₹15,000 ($35 – $165)">₹3,000 – ₹15,000 ($35 – $165)</option>
+              <option value="₹15,000 – ₹50,000 ($165 – $540)" selected>₹15,000 – ₹50,000 ($165 – $540)</option>
+              <option value="₹50,000 – ₹1,50,000 ($540 – $1,625)">₹50,000 – ₹1,50,000 ($540 – $1,625)</option>
+              <option value="₹1,50,000 – ₹5,00,000 ($1,625 – $5,400)">₹1,50,000 – ₹5,00,000 ($1,625 – $5,400)</option>
+              <option value="₹5,00,000+ / Enterprise Custom ($5,400+)">₹5,00,000+ / Enterprise Custom ($5,400+)</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="c-type" class="block text-xs font-bold text-slate-700 mb-1">Service Category *</label>
+          <select id="c-type" name="service" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:border-blue-500">
+            <option value="AI Solution / Custom Chatbot / Automation">AI Solution / Custom Chatbot / Automation</option>
+            <option value="Custom Software / Cloud ERP System">Custom Software / Cloud ERP System</option>
+            <option value="Website / E-Commerce / SaaS Platform">Website / E-Commerce / SaaS Platform</option>
+            <option value="iOS & Android Mobile Application">iOS &amp; Android Mobile Application</option>
+            <option value="Cybersecurity / Cloud DevOps">Cybersecurity / Cloud DevOps</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="c-brief" class="block text-xs font-bold text-slate-700 mb-1">Project Brief *</label>
+          <textarea id="c-brief" name="details" rows="2" required placeholder="Briefly describe your requirements..." class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-blue-500"></textarea>
+        </div>
+
+        <button type="submit" aria-label="Send Form Data to WhatsApp +91 7089375481" class="btn-brand-pill w-full py-3.5 rounded-full text-white font-extrabold text-sm mt-1">
+          Send Details on WhatsApp (+91 7089375481) →
+        </button>
+      </form>
+
+      <div id="consult-feedback" class="hidden mt-4 p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs"></div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE JAVASCRIPT -->
+  <script>
+    /* ==========================================================================
+       1. INTERACTIVE LAPTOP MOCKUP TABS IN HERO COLLAGE
+       ========================================================================== */
+    const laptopTabData = {
+      ai: [
+        { name: 'AI Support Agent', tag: 'LLM + RAG', metric: '94% Auto-Solve', color: 'from-cyan-500 to-blue-600' },
+        { name: 'Fraud Shield AI', tag: 'FinTech ML', metric: '0.02s Scan', color: 'from-blue-600 to-indigo-600' },
+        { name: 'Talent Analytics', tag: 'Sports AI', metric: '3.2x Accuracy', color: 'from-indigo-600 to-violet-600' }
+      ],
+      erp: [
+        { name: 'Itkendra ERP', tag: 'Ed-Tech Suite', metric: '50K+ Students', color: 'from-cyan-500 to-blue-600' },
+        { name: 'HR & Payroll', tag: 'Biometric Sync', metric: '100% Automated', color: 'from-blue-600 to-indigo-600' },
+        { name: 'Inventory Core', tag: 'Multi-Branch', metric: 'Real-Time Sync', color: 'from-indigo-600 to-violet-600' }
+      ],
+      apps: [
+        { name: 'Fortyfi Global', tag: 'Corporate SaaS', metric: 'Global Reach', color: 'from-cyan-500 to-blue-600' },
+        { name: 'FastFly Travel', tag: 'Booking Engine', metric: '2.1x Bookings', color: 'from-blue-600 to-indigo-600' },
+        { name: 'Dacoration', tag: 'Sydney Luxury', metric: 'Bespoke UX', color: 'from-indigo-600 to-violet-600' }
+      ],
+      sec: [
+        { name: '24/7 SOC Shield', tag: 'Threat Intel', metric: 'Zero Breaches', color: 'from-cyan-500 to-blue-600' },
+        { name: 'VAPT Audit Pro', tag: 'Pen-Testing', metric: 'ISO Ready', color: 'from-blue-600 to-indigo-600' },
+        { name: 'AWS Auto-Scale', tag: 'Cloud DevOps', metric: '99.9% Uptime', color: 'from-indigo-600 to-violet-600' }
+      ]
+    };
+
+    function switchLaptopTab(tabKey) {
+      document.querySelectorAll('.laptop-tab').forEach(btn => {
+        btn.classList.remove('bg-blue-600', 'text-white');
+        btn.classList.add('text-slate-600');
+      });
+      event.target.classList.remove('text-slate-600');
+      event.target.classList.add('bg-blue-600', 'text-white');
+
+      renderLaptopGrid(tabKey);
+    }
+
+    function renderLaptopGrid(tabKey) {
+      const grid = document.getElementById('laptop-cards-grid');
+      const items = laptopTabData[tabKey] || laptopTabData.ai;
+      grid.innerHTML = items.map(item => `
+        <div class="rounded-xl border border-slate-100 p-2.5 bg-slate-50/70 hover:bg-white hover:shadow-sm transition-all">
+          <div class="h-10 rounded-lg bg-gradient-to-r ${item.color} flex items-center justify-center text-white font-extrabold text-[10px] mb-2">
+            ${item.tag}
+          </div>
+          <div class="font-extrabold text-[11px] text-slate-900 truncate">${item.name}</div>
+          <div class="text-[9px] font-bold text-blue-600 mt-0.5">${item.metric}</div>
+          <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="mt-2 block text-center py-1 rounded-md bg-blue-600 text-white font-bold text-[9px]">
+            Inspect
+          </a>
+        </div>
+      `).join('');
+    }
+
+    /* ==========================================================================
+       2. PORTFOLIO DATA, FILTERING & CASE STUDY MODAL
+       ========================================================================== */
+    const projects = [
+      {
+        id: 'fortyfi',
+        title: 'Fortyfi Global',
+        cat: 'web',
+        badge: 'Corporate SaaS',
+        metric: '3.1x Lead Conversion',
+        stack: 'Next.js • Cloud CRM • Automation',
+        summary: 'End-to-end corporate expansion platform automating international company formation, visa advisory workflows, and executive workspace bookings.',
+        challenge: 'Manual multi-country company registration and visa documentation caused long onboarding delays for global founders.',
+        solution: 'Engineered a guided digital portal with automated document checklists, instant workspace scheduling, and CRM pipeline sync.'
+      },
+      {
+        id: 'itkendra',
+        title: 'Itkendra School ERP',
+        cat: 'erp',
+        badge: 'Enterprise Ed-Tech ERP',
+        metric: '50,000+ Active Users',
+        stack: 'Laravel • Flutter • MySQL',
+        summary: 'Multi-tenant cloud ERP & mobile app suite streamlining student admissions, automated fee billing, biometric attendance, and exam analytics.',
+        challenge: 'Educational institutions struggled with disconnected spreadsheets for fees, attendance, and parent communication.',
+        solution: 'Built an all-in-one cloud ERP with dedicated Android/iOS parent & teacher apps and instant UPI fee reconciliation.'
+      },
+      {
+        id: 'cointree',
+        title: 'Cointree Exchange AI Shield',
+        cat: 'ai',
+        badge: 'AI & FinTech Security',
+        metric: '99.98% Fraud Prevention',
+        stack: 'Python ML • Zero-Trust SOC • API',
+        summary: 'Real-time AI anomaly detection and exchange security hardening protecting high-volume digital asset transactions.',
+        challenge: 'Needed sub-second behavioral risk scoring without adding friction for legitimate crypto exchange traders.',
+        solution: 'Deployed real-time machine learning risk pipelines combined with multi-layer API rate limiting and SOC monitoring.'
+      },
+      {
+        id: 'rublex',
+        title: 'Rublex Trading Engine',
+        cat: 'ai',
+        badge: 'Algorithmic FinTech',
+        metric: '14ms Execution Latency',
+        stack: 'Low-Latency Core • AI Analytics',
+        summary: 'High-reliability AI trading infrastructure delivering ultra-fast order routing, live portfolio telemetry, and automated risk controls.',
+        challenge: 'Legacy execution pipelines experienced latency spikes during peak market volatility.',
+        solution: 'Re-architected core matching & telemetry microservices with predictive load balancing and real-time analytics.'
+      },
+      {
+        id: 'mahd',
+        title: 'MAHD Sports Academy AI',
+        cat: 'ai',
+        badge: 'Predictive AI Platform',
+        metric: '3.2x Scouting Efficiency',
+        stack: 'Computer Vision • Predictive ML',
+        summary: 'AI-powered athlete talent identification and biometric performance analytics platform built for elite sports academies.',
+        challenge: 'Scouts lacked unified longitudinal metrics to evaluate youth athlete potential across regional trials.',
+        solution: 'Created a predictive talent scoring engine with interactive coach dashboards and mobile field-testing capture.'
+      },
+      {
+        id: 'fastfly',
+        title: 'FastFly Travel Agency',
+        cat: 'web',
+        badge: 'Global Travel Portal',
+        metric: '2.4x Organic Traffic',
+        stack: 'Web Platform • Technical SEO',
+        summary: 'International flight/holiday booking showcase and visa consultancy platform engineered for rapid global search visibility.',
+        challenge: 'Low mobile conversion and fragmented visa inquiry handling across international destinations.',
+        solution: 'Designed a blazing-fast responsive booking portal with instant WhatsApp/CRM lead routing and structured SEO.'
+      },
+      {
+        id: 'dacoration',
+        title: 'Dacoration Sydney',
+        cat: 'web',
+        badge: 'Luxury Brand & UI/UX',
+        metric: '+185% Inquiry Growth',
+        stack: 'Bespoke UI/UX • Performance Web',
+        summary: 'Editorial-grade digital showcase and interactive event styling inquiry suite crafted for Sydney’s premier wedding studio.',
+        challenge: 'High-resolution event galleries needed to load instantaneously on mobile without compromising visual luxury.',
+        solution: 'Crafted a custom visual storytelling experience with progressive media loading and interactive consultation booking.'
+      },
+      {
+        id: 'chr',
+        title: 'CHR Chandigarh Healthcare',
+        cat: 'health',
+        badge: 'Healthcare & Tele-Care',
+        metric: '10,000+ Consultations',
+        stack: 'Healthcare Portal • Booking Engine',
+        summary: 'Patient-first digital healthcare and homeopathic wellness platform enabling online consultations and treatment tracking.',
+        challenge: 'Patients needed seamless remote appointment booking and digital prescription access across cities.',
+        solution: 'Built an intuitive patient portal with automated appointment reminders, doctor schedules, and wellness resources.'
+      },
+      {
+        id: 'sugandhini',
+        title: 'Sugandhini Publications',
+        cat: 'erp',
+        badge: 'Publishing E-Commerce',
+        metric: '40% Faster Order Dispatch',
+        stack: 'E-Commerce • Inventory Sync',
+        summary: 'Academic publishing storefront and institutional bulk-ordering system with automated inventory and dispatch tracking.',
+        challenge: 'Seasonal academic demand spikes overwhelmed manual book order processing and stock tracking.',
+        solution: 'Launched a unified B2C/institutional e-commerce platform synced directly with warehouse stock levels.'
+      }
+    ];
+
+    function renderPortfolio(filter = 'all') {
+      const grid = document.getElementById('portfolio-grid');
+      const filtered = filter === 'all' ? projects : projects.filter(p => p.cat === filter);
+
+      grid.innerHTML = filtered.map(p => `
+        <article class="floating-widget rounded-2xl overflow-hidden flex flex-col justify-between group">
+          <div>
+            <!-- Miniature UI Preview Header (Cyan -> Blue -> Violet Brand Theme) -->
+            <div class="h-44 brand-gradient p-5 text-white flex flex-col justify-between relative overflow-hidden">
+              <div class="flex items-center justify-between relative z-10">
+                <span class="px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-xs text-[11px] font-bold">
+                  ${p.badge}
+                </span>
+                <span class="px-2.5 py-1 rounded-full bg-slate-950/30 text-[11px] font-extrabold">
+                  ${p.metric}
+                </span>
+              </div>
+              <div class="relative z-10">
+                <h3 class="font-extrabold text-2xl leading-tight">${p.title}</h3>
+                <p class="text-blue-100 text-xs mt-1 font-medium">${p.stack}</p>
+              </div>
+              <div class="absolute -right-6 -bottom-6 w-28 h-28 rounded-full bg-white/10"></div>
+            </div>
+
+            <div class="p-6">
+              <p class="text-slate-600 text-sm leading-relaxed">
+                ${p.summary}
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="openCaseModal('${p.id}')" class="text-xs sm:text-sm font-extrabold text-blue-600 hover:text-violet-700 inline-flex items-center gap-1">
+              <span>Inspect Case Study</span>
+              <span>→</span>
+            </button>
+            <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-slate-500 hover:text-blue-600">
+              Live Portal ↗
+            </a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Portfolio Category Filter Click Handler
+    document.querySelectorAll('.port-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.port-filter-btn').forEach(b => {
+          b.classList.remove('btn-brand-pill', 'text-white');
+          b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        });
+        btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        btn.classList.add('btn-brand-pill', 'text-white');
+        renderPortfolio(btn.dataset.cat);
+      });
+    });
+
+    /* ==========================================================================
+       3. CASE STUDY & CONSULTATION MODALS
+       ========================================================================== */
+    const caseModal = document.getElementById('case-modal');
+    function openCaseModal(projectId) {
+      const p = projects.find(item => item.id === projectId);
+      if (!p) return;
+
+      document.getElementById('case-modal-body').innerHTML = `
+        <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-700 font-extrabold text-xs mb-2">${p.badge}</span>
+        <h3 class="font-extrabold text-2xl sm:text-3xl text-slate-900 mb-1">${p.title}</h3>
+        <div class="text-xs font-bold text-cyan-700 mb-5">${p.stack} • Impact: ${p.metric}</div>
+
+        <div class="space-y-4 text-sm text-slate-600">
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+            <div class="font-extrabold text-slate-900 text-xs uppercase tracking-wider mb-1">Business Challenge</div>
+            <p>${p.challenge}</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-blue-50/60 border border-blue-100">
+            <div class="font-extrabold text-blue-900 text-xs uppercase tracking-wider mb-1">Namposh Engineered Solution</div>
+            <p>${p.solution}</p>
+          </div>
+        </div>
+
+        <div class="mt-6 flex flex-col sm:flex-row gap-3">
+          <a href="https://namposhitsolution.com/" target="_blank" rel="noopener noreferrer" class="btn-brand-pill flex-1 py-3.5 rounded-full text-white font-bold text-sm text-center">
+            Explore Similar Solutions on namposhitsolution.com ↗
+          </a>
+          <button type="button" onclick="closeCaseModal(); openConsultModal('${p.title}');" class="px-5 py-3.5 rounded-full border border-slate-200 font-bold text-slate-700 text-sm hover:bg-slate-50">
+            Request Quote on WhatsApp
+          </button>
+        </div>
+      `;
+      caseModal.classList.remove('hidden');
+      caseModal.classList.add('flex');
+    }
+
+    function closeCaseModal() {
+      caseModal.classList.add('hidden');
+      caseModal.classList.remove('flex');
+    }
+
+    caseModal.addEventListener('click', (e) => {
+      if (e.target === caseModal) closeCaseModal();
+    });
+
+    const consultModal = document.getElementById('consult-modal');
+    function openConsultModal(prefillProject = '') {
+      if (prefillProject) {
+        const briefField = document.getElementById('c-brief');
+        if (briefField) {
+          briefField.value = `Interested in building a solution similar to ${prefillProject}.`;
+        }
+      }
+      consultModal.classList.remove('hidden');
+      consultModal.classList.add('flex');
+    }
+    function closeConsultModal() {
+      consultModal.classList.add('hidden');
+      consultModal.classList.remove('flex');
+    }
+
+    consultModal.addEventListener('click', (e) => {
+      if (e.target === consultModal) closeConsultModal();
+    });
+
+    /* ==========================================================================
+       UNIVERSAL WHATSAPP LEAD DISPATCHER (+91 7089375481) FOR EVERY FORM
+       ========================================================================== */
+    const WHATSAPP_NUMBER = '917089375481';
+    const waToast = document.getElementById('wa-toast');
+    const waFallbackLink = document.getElementById('wa-fallback-link');
+    let toastTimer = null;
+
+    function showWaToast(waUrl) {
+      waFallbackLink.href = waUrl;
+      waToast.classList.remove('hidden');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        waToast.classList.add('hidden');
+      }, 12000);
+    }
+
+    function hideWaToast() {
+      waToast.classList.add('hidden');
+    }
+
+    function dispatchFormToWhatsApp(formElement) {
+      const formData = new FormData(formElement);
+      const source = formElement.getAttribute('data-form-source') || 'Namposh Landing Page Form';
+      const fullName = (formData.get('fullName') || 'Not Provided').toString().trim();
+      const phone = (formData.get('phone') || 'Not Provided').toString().trim();
+      const email = (formData.get('email') || 'Not Provided').toString().trim();
+      const service = (formData.get('service') || 'General IT / AI Consultation').toString().trim();
+      const budget = (formData.get('budget') || 'Not Specified').toString().trim();
+      const details = (formData.get('details') || 'Callback / Quick Inquiry requested').toString().trim();
+      const pageUrl = window.location.href;
+
+      const messageLines = [
+        `🚀 *New Inquiry — Namposh IT Solution*`,
+        `📌 *Form Source:* ${source}`,
+        `👤 *Name:* ${fullName}`,
+        `📱 *Phone/WhatsApp:* ${phone}`,
+        `📧 *Email:* ${email}`,
+        `🛠️ *Service:* ${service}`,
+        `💰 *Budget:* ${budget}`,
+        `📝 *Project Details:* ${details}`,
+        `🌐 *Page URL:* ${pageUrl}`
+      ];
+
+      const formattedText = messageLines.join('\n');
+      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(formattedText)}`;
+
+      // Show confirmation banner with manual fallback button
+      showWaToast(waUrl);
+
+      // Open WhatsApp with pre-filled inquiry in a new tab
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+      return waUrl;
+    }
+
+    // Attach Universal WhatsApp Handler to ALL forms on the page
+    document.querySelectorAll('form').forEach(form => {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const waUrl = dispatchFormToWhatsApp(form);
+
+        if (form.id === 'consult-form') {
+          const name = (new FormData(form).get('fullName') || '').toString().trim();
+          const fb = document.getElementById('consult-feedback');
+          fb.classList.remove('hidden');
+          fb.innerHTML = `<strong>Thank you, ${name}!</strong> Your details have been sent to WhatsApp <strong>+91 7089375481</strong>. <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="underline font-bold text-emerald-700">Click here if WhatsApp didn't open ↗</a>`;
+        }
+      });
+    });
+
+    /* ==========================================================================
+       4. MOBILE NAVIGATION & SCROLL REVEAL
+       ========================================================================== */
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    const burgerIcon = document.getElementById('burger-icon');
+    const closeIcon = document.getElementById('close-icon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileDrawer.classList.toggle('hidden');
+      burgerIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.add('hidden');
+        burgerIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+      });
+    });
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    window.addEventListener('load', () => {
+      renderLaptopGrid('ai');
+      renderPortfolio('all');
+      document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+    });
+  </script>
 </body>
-
 </html>
